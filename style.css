@@ -1,0 +1,13 @@
+* {}
+
+nav {
+    padding: 10px;
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav ul li {
+    list-style-type: none;
+    
+}
